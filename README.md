@@ -51,12 +51,14 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Hithesh888/leetcode-practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Hithesh888/leetcode-practice/tree/main/0389-find-the-difference/) | Easy |
 | [0412-fizz-buzz](https://github.com/Hithesh888/leetcode-practice/tree/main/0412-fizz-buzz/) | Easy |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Hithesh888/leetcode-practice/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Hithesh888/leetcode-practice/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/Hithesh888/leetcode-practice/tree/main/0067-add-binary/) | Easy |
 | [0412-fizz-buzz](https://github.com/Hithesh888/leetcode-practice/tree/main/0412-fizz-buzz/) | Easy |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Hithesh888/leetcode-practice/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -156,4 +158,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Hithesh888/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Hithesh888/leetcode-practice/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 <!---LeetCode Topics End-->
