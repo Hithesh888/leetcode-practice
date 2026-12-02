@@ -53,6 +53,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Hithesh888/leetcode-practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Hithesh888/leetcode-practice/tree/main/0389-find-the-difference/) | Easy |
 | [0412-fizz-buzz](https://github.com/Hithesh888/leetcode-practice/tree/main/0412-fizz-buzz/) | Easy |
+| [0443-string-compression](https://github.com/Hithesh888/leetcode-practice/tree/main/0443-string-compression/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Hithesh888/leetcode-practice/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -129,6 +130,7 @@
 | [0088-merge-sorted-array](https://github.com/Hithesh888/leetcode-practice/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Hithesh888/leetcode-practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Hithesh888/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0443-string-compression](https://github.com/Hithesh888/leetcode-practice/tree/main/0443-string-compression/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
